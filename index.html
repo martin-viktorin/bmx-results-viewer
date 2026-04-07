@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMX Race Report</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div>
+        <h1>BMX Race Report</h1>
+      </div>
+      <div class="summary-panel">
+        <div class="summary-item">
+          <span class="summary-label">Závod</span>
+          <strong id="summary-event">Bez načtených dat</strong>
+        </div>
+        <div class="summary-item">
+          <span class="summary-label">Kategorie</span>
+          <strong id="summary-categories">0</strong>
+        </div>
+        <div class="summary-item">
+          <span class="summary-label">Závodníci</span>
+          <strong id="summary-riders">0</strong>
+        </div>
+      </div>
+    </header>
+
+    <section class="toolbar">
+      <label class="control">
+        <span>Závod</span>
+        <select id="report-select">
+          <option value="">Načítám seznam reportů...</option>
+        </select>
+      </label>
+
+      <label class="control">
+        <span>Kategorie</span>
+        <select id="category-select">
+          <option value="">Všechny kategorie</option>
+        </select>
+      </label>
+
+      <label class="control">
+        <span>Závodník</span>
+        <select id="rider-select">
+          <option value="">Všichni závodníci</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="status-banner" class="status-banner" aria-live="polite"></section>
+
+    <section id="charts-root" class="charts-root"></section>
+
+    <main id="results-root" class="results-root">
+      <section class="empty-state">
+        <h2>Zatím tu nejsou žádná data</h2>
+        <p>
+          Do složky <code>results</code> přidej HTML reporty a otevři stránku přes lokální server.
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <template id="category-template">
+    <section class="category-card">
+      <div class="category-header">
+        <div>
+          <p class="category-meta"></p>
+          <h2 class="category-title"></h2>
+        </div>
+        <div class="category-stats"></div>
+      </div>
+      <div class="table-scroll">
+        <table class="results-table">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </template>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+

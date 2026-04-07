@@ -1,0 +1,19 @@
+{
+  "reports": [
+    {
+      "id": "2026-CL-1-Litomerice",
+      "label": "2026-CL-1-Litomerice",
+      "file": "2026-CL-1-Litomerice.html"
+    },
+    {
+      "id": "2026-CL-2-Litomerice",
+      "label": "2026-CL-2-Litomerice",
+      "file": "2026-CL-2-Litomerice.html"
+    },
+    {
+      "id": "2026-open-season-repy",
+      "label": "2026-open-season-repy",
+      "file": "2026-open-season-repy.htm"
+    }
+  ]
+}

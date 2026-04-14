@@ -1,6 +1,11 @@
 {
   "reports": [
     {
+      "id": "2026-open-season-repy",
+      "label": "2026-open-season-repy",
+      "file": "2026-open-season-repy.htm"
+    },
+    {
       "id": "2026-CL-1-Litomerice",
       "label": "2026-CL-1-Litomerice",
       "file": "2026-CL-1-Litomerice.html"
@@ -11,9 +16,14 @@
       "file": "2026-CL-2-Litomerice.html"
     },
     {
-      "id": "2026-open-season-repy",
-      "label": "2026-open-season-repy",
-      "file": "2026-open-season-repy.htm"
+      "id": "2026-CP-1-Pardubice",
+      "label": "2026-CP-1-Pardubice",
+      "file": "2026-CP-1-Pardubice"
+    },
+    {
+      "id": "2026-CP-2-Pardubice",
+      "label": "2026-CP-2-Pardubice",
+      "file": "2026-CP-2-Pardubice"
     }
   ]
 }
